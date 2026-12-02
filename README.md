@@ -161,6 +161,13 @@ Interactive dashboard with multiple report pages and dynamic filtering.
 ° Top customers spent almost double the average customer revenue  
 ° India generated the highest revenue, followed by China and the United States
 
+## Business Recommendations
+- Focus marketing and inventory on the top revenue categories: Sports, Sci-Fi, Animation and Drama
+- Test adding more copies of top films, which were rented 30+ times with only 8 copies each
+- Create a loyalty program for top customers, who spend almost double the average customer
+- Run targeted campaigns in the top countries, India and China
+- Keep both stores balanced, since they perform almost the same and inventory does not need to be moved between them
+
 ---
 
 ##  Notes
